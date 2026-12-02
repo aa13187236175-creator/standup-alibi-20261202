@@ -2,7 +2,8 @@
 """Standup Alibi Sprint — make.fun entry.
 
 Writes a one-line excuse for missing the morning standup to
-/output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
+/output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt). One line,
+132 characters, inside the 180-character gate.
 """
 
 import os
